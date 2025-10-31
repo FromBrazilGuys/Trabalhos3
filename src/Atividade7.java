@@ -1,7 +1,7 @@
 import java.util.Scanner;
-public class Atividade8 {
+public class Atividade7 {
     public static void main(String[] args) {
-        Scanner leitor = new Scanner(System.in);
+        Scanner leitor = new Scanner(System.i   n);
 
         System.out.println("Digite o primeiro número");
         double numero1 = leitor.nextDouble();

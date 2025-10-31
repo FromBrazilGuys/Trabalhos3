@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Ativiade5 {
+public class Atividade5 {
     public static void main(String[] args) {
         Scanner leitor = new Scanner(System.in);
 
@@ -12,11 +12,10 @@ public class Ativiade5 {
         System.out.println("Digite sua idade:");
         int idade = leitor.nextInt();
 
-        System.out.println("Digite a primeira letra do seu nome:");
-        String Letra = leitor.nextLine();
+        char letra = nome.charAt(0);
 
-            System.out.println("Olá, " + nome + " " + sobrenome + " de " + idade + " anos, com a inicial "
-                + Letra + " , Seja bem vindo");
+        System.out.println("Olá, " + nome + " " + sobrenome + " de "
+                + idade + " anos, com a inicial " + letra + " , Seja bem vindo");
 
 
 
